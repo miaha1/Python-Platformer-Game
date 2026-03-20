@@ -38,4 +38,4 @@ python main.py
 - [Pygame](https://www.pygame.org/) - Comprehensive set of Python modules designed for writing video games.
 
 ## 👨‍💻 Developer Notes
-This project demonstrates solid Object-Oriented Programming (OOP) principles, collision detection logic, sprite animations, and game-loop state management—perfect for a robust portfolio showcase!
+This project demonstrates solid Object-Oriented Programming (OOP) principles, collision detection logic, sprite animations, and game-loop state management—perfect.
